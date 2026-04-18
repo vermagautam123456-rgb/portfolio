@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Smart Product Advisor</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<div class="navbar">
+    <h2>⚡ Smart Product Advisor</h2>
+    <div>
+        <button class="nav-btn">Login</button>
+        <button class="nav-btn">Signup</button>
+    </div>
+</div>
+
+<!-- HERO -->
+<div class="hero">
+    <h1>Smart Product Advisor</h1>
+    <p>Your intelligent guide to choosing the right specifications</p>
+</div>
+
+<!-- MAIN -->
+<div class="card">
+
+    <select id="product" onchange="updatePurpose()">
+        <option value="">Select Product</option>
+        <option value="laptop">Laptop</option>
+        <option value="mobile">Mobile</option>
+        <option value="tv">TV</option>
+        <option value="ac">AC</option>
+        <option value="bike">Fitness Bike</option>
+    </select>
+
+    <select id="purpose">
+        <option value="">Select Purpose</option>
+    </select>
+
+    <button onclick="getSpecs()">Analyze</button>
+    <button onclick="explainSpecs()">Explain</button>
+
+</div>
+
+<div id="output"></div>
+
+<!-- CHATBOT -->
+<div class="chatbox">
+    <div class="chat-header">Assistant</div>
+    <div id="chat-body"></div>
+    <input id="chat-input" placeholder="Ask something...">
+    <button onclick="sendMessage()">Send</button>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
